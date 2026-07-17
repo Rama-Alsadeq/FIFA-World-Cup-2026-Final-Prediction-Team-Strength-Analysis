@@ -1,6 +1,6 @@
 # FIFA World Cup 2026 — Final Matches Outcome Prediction & Team Strength Modeling
 
-Predicting the result of FIFA World Cup 2026 matches — including the **Final** and the **Third-Place match** — using only information known **before kickoff**, combining classical supervised classification with probabilistic team-strength (Bradley–Terry / Bayesian) models.
+Predicting the result of FIFA World Cup 2026 matches -- including the **Final** and the **Third-Place match** -- using only information known **before kickoff**, combining classical supervised classification with probabilistic team-strength (Bradley–Terry / Bayesian) models.
 
 ## Table of Contents
 
